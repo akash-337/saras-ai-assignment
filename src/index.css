@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: url("/assets/ai-journey-bg.svg") no-repeat center top;
+  background-size: cover;
+  min-height: 100vh;
+  padding: 2% 4%;
+}
+
+.connector-container {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 32px;
+  bottom: -44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.connector-box {
+  width: 80px;
+  background-color: rgb(0, 0, 0);
+  border-radius: 40px;
+  flex: 1 1 0%;
+}
+
+.connector {
+  position: absolute;
+  inset: 4px;
+  border-radius: 36px;
+  background: linear-gradient(
+    90deg,
+    rgb(249, 115, 22) 0%,
+    rgb(249, 115, 22) 1px,
+    rgb(0, 0, 0) 0px,
+    rgb(0, 0, 0) calc(100% - 1px),
+    rgb(249, 115, 22) calc(100% - 4px),
+    rgb(249, 115, 22) 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.connector-line {
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: repeating-linear-gradient(
+    rgb(255, 255, 255) 0px,
+    rgb(255, 255, 255) 12px,
+    transparent 12px,
+    transparent 20px
+  );
+  border-radius: 1px;
+}
+
+.skills {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  flex-flow: wrap;
+}
+
+.red-flag-container {
+  background: rgb(255 255 255);
+  border: 1px solid rgb(248 180 182);
+}
+
+.red-flag-chip {
+  background: rgb(255 241 242);
+  border-radius: 5px;
+  margin: 4px;
+  padding: 2px;
+  border: 1px solid rgb(250 219 218);
+}
+
+.orange-flag-container {
+  background: #ffede4;
+  border: 1px solid #f6cbbf;
+}
+
+.orange-flag-chip {
+  background: #ffffff;
+  border-radius: 5px;
+  margin: 4px;
+  padding: 2px;
+  border: 1px solid #f2d8cd;
+}
+
+.purple-flag-container {
+  background: #ffffff;
+  border: 1px solid #f6cbbf;
+}
+
+.purple-flag-chip {
+  background: #f6f6f6;
+  border-radius: 5px;
+  margin: 4px;
+  padding: 2px;
+  border: 1px solid #eeeeee;
+}
+
+.purple-connector {
+  border-width: 1px;
+  border-style: dashed solid;
+  border-color: #b1a1ba;
+  border-image: initial;
+  height: 0px;
+  width: 60px;
+}
+
+.orange-connector {
+  border-width: 1px;
+  border-style: dashed solid;
+  border-color: #b1a1ba;
+  border-image: initial;
+  height: 0px;
+  width: 60px;
+}
+
+.red-connector {
+  border-width: 1px;
+  border-style: dashed solid;
+  border-color: #f00609;
+  border-image: initial;
+  height: 0px;
+  width: 60px;
+}
